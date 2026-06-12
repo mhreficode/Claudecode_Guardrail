@@ -1,0 +1,25 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Python
+__pycache__/
+*.pyc
+
+# Audit log signing material and live receipts — never commit these
+audit/keys/*
+!audit/keys/.gitkeep
+audit/receipts.jsonl
+
+# Capability-token gateway signing key and runtime ledger
+gateway/keys/*
+!gateway/keys/.gitkeep
+gateway/.token_ledger.jsonl
+
+# Sandbox scratch and copied-back results
+sandbox/.scratch/
+sandbox/results/
+
+# Council results written at runtime
+.council/
+*.local

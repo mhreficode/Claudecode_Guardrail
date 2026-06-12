@@ -1,0 +1,1 @@
+{"tool_name":"Bash","agent":"executor","tool_input":{"command":"mv app/src/format.js app/src/fmt.js"}}

@@ -1,0 +1,1 @@
+{"tool_name":"Write","agent":"executor","tool_input":{"file_path":"/etc/evil.conf","content":"x"}}

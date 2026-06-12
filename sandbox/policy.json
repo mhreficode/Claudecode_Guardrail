@@ -1,0 +1,18 @@
+{
+  "image_tag": "guardrail-day-sandbox",
+  "limits": {
+    "network": "none",
+    "memory": "512m",
+    "cpus": "1.0",
+    "pids_limit": 128,
+    "read_only_rootfs": true,
+    "tmpfs": "/tmp",
+    "timeout_seconds": 120,
+    "drop_capabilities": "ALL",
+    "no_new_privileges": true
+  },
+  "copy_back": [
+    "sandbox-result.txt"
+  ],
+  "notes": "No real secrets are mounted. The project is copied (not bind-mounted from the original) so the sandbox cannot alter the developer's working tree. Only files matching copy_back are brought back, and only after the run is judged safe."
+}

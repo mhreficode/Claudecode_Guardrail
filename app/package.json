@@ -1,0 +1,15 @@
+{
+  "name": "guardrail-day-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal access-request formatter the agents edit and test during the guardrails workshop.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "lint": "eslint src test",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "eslint": "^9.13.0"
+  }
+}
